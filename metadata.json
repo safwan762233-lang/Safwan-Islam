@@ -1,0 +1,9 @@
+{
+  "name": "SAFWAN PREMIUM",
+  "description": "A feature-complete, high-performance social media architecture mimicking every native feature of Instagram with integrated AI assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
